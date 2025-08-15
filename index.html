@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Healthy Bits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <h1>Healthy Bits</h1>
+    <p>Eat Better Feel Better</p>
+  </header>
+  <div class="container fade-in">
+    <label for="food">choose your food</label>
+    <select id="food">
+      <option value="rice">Rice</option>
+      <option value="chicken">chicken</option>
+      <option value="potato">potato</option>
+    </select>
+
+    <label for="weight">Enter Weight (g)</label>
+    <input type="number" id="weight" placeholder="100" />
+
+    <button onclick="calculateCalories()">Calculate calories</button>
+
+    <div id="result"></div>
+  </div>
+  <footer class="main-footer">
+    <p>Crafted with code & Care</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
